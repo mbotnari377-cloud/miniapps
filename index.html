@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>VIN Checker</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Telegram Web App -->
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+
+<body>
+  <div class="app">
+
+    <div class="header">
+      <h1>🚗 VIN Checker</h1>
+      <p>Проверь историю автомобиля</p>
+    </div>
+
+    <div class="card">
+      <input id="vinInput" type="text" placeholder="Введите VIN (17 символов)" maxlength="17">
+      <button onclick="checkVIN()">Проверить</button>
+    </div>
+
+    <div id="result" class="result hidden"></div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
